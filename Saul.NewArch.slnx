@@ -1,0 +1,29 @@
+<Solution>
+  <Folder Name="/Application/">
+    <Project Path="Saul.NewArch.Application.DTO/Saul.NewArch.Application.DTO.csproj" />
+    <Project Path="Saul.NewArch.Application.Interface/Saul.NewArch.Application.Interface.csproj" />
+    <Project Path="Saul.NewArch.Application.Main/Saul.NewArch.Application.Main.csproj" />
+    <Project Path="Saul.NewArch.Application.Validator/Saul.NewArch.Application.Validator.csproj" />
+  </Folder>
+  <Folder Name="/Domain/">
+    <Project Path="Saul.NewArch.Domain.Core/Saul.NewArch.Domain.Core.csproj" />
+    <Project Path="Saul.NewArch.Domain.Entity/Saul.NewArch.Domain.Entity.csproj" />
+    <Project Path="Saul.NewArch.Domain.Interface/Saul.NewArch.Domain.Interface.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Saul.NewArch.Infrastructure.Data/Saul.NewArch.Infrastructure.Data.csproj" />
+    <Project Path="Saul.NewArch.Infrastructure.Interface/Saul.NewArch.Infrastructure.Interface.csproj" />
+    <Project Path="Saul.NewArch.Infrastructure.Repository/Saul.NewArch.Infrastructure.Repository.csproj" />
+  </Folder>
+  <Folder Name="/Service/">
+    <Project Path="Saul.NewArch.Services.WebApi/Saul.NewArch.Services.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/Test/">
+    <Project Path="Saul.NewArch.Application.IntegrationTest/Saul.NewArch.Application.IntegrationTest.csproj" />
+  </Folder>
+  <Folder Name="/Transversal/">
+    <Project Path="Saul.NewArch.Transversal.Common/Saul.NewArch.Transversal.Common.csproj" />
+    <Project Path="Saul.NewArch.Transversal.Logging/Saul.NewArch.Transversal.Logging.csproj" />
+    <Project Path="Saul.NewArch.Transversal.Mapper/Saul.NewArch.Transversal.Mapper.csproj" />
+  </Folder>
+</Solution>
